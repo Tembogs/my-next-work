@@ -7,7 +7,7 @@ import Nav from "./components/Nav";
 export default function Home() {
   return (
    <main>
-    <h1 className="text-blue-200">hello world</h1>
+    <h1 className="text-blue-200">hello world1</h1>
     <Lot />
     <Nav/>
    </main>
